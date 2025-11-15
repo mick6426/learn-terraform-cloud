@@ -1,7 +1,7 @@
 terraform {
 
   cloud {
-    organization = "hermann_company"
+    organization = "Emick"
 
     workspaces {
       name = "terraform-cloud-ec2"
